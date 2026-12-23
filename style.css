@@ -213,3 +213,10 @@ h2 { font-size: 31px; font-weight: 600; }
   .small-project { padding-top: 21px; }
   .project-heading { gap: 14px; margin-bottom: 10px; }
 }
+
+.nav-docs,.docs-status {color:var(--muted);display:inline-flex;align-items:center;gap:.4em;white-space:nowrap;align-self:center}
+.nav-docs small {font-size:13px}
+.docs-status {margin:0 4px;font-size:15px;min-height:40px}
+@media(max-width:700px){.nav-docs {line-height:1.15;flex-direction:column;gap:1px}.nav-docs small{font-size:12px}.docs-status{min-height:28px;margin-left:0}.nav-links{gap:6px}}
+@media(max-width:350px){.nav-links a,.nav-docs{font-size:14px}}
+.figure-scroll .expanded-figure[src*="contexthands-comparison"]{min-width:1500px}
